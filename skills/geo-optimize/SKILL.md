@@ -1,6 +1,13 @@
-# GEO Optimize - Expert Analysis
+---
+name: geo-optimize
+description: >-
+  Optimize content and pages to get cited by AI search engines (ChatGPT,
+  Perplexity, Claude, Google AI Overview) using keyword intelligence,
+  competitor comparison, and GEO tactics (answer capsules, FAQ schema,
+  comparison tables, cited statistics).
+---
 
-Optimize content to get cited by AI search engines (ChatGPT, Perplexity, Claude, Google AI Overview). This skill performs deep competitive analysis and generates specific, actionable recommendations with ready-to-use content.
+# GEO Optimize - Expert Analysis
 
 ## Usage
 
@@ -41,7 +48,7 @@ From the response, extract and note:
 
 ### Step 2: Analyze Target Page
 
-Use WebFetch to read the target URL. As you read, identify:
+Fetch and read the target URL. As you read, identify:
 
 **Content Structure:**
 - H1, H2, H3 headings (list them)
@@ -61,7 +68,7 @@ Use WebFetch to read the target URL. As you read, identify:
 
 For each competitor domain from `competitorPages[]`:
 1. Construct their likely URL (domain + search for their ranking page)
-2. Use WebFetch to read their content
+2. Fetch and read their content
 3. Extract their structure:
    - H2 headings (what topics do they cover?)
    - FAQ questions (if any)

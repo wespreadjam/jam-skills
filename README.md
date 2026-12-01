@@ -4,6 +4,12 @@ AI-powered distribution intelligence from [JAM](https://spreadjam.com).
 
 ## Installation
 
+**Via `skills` CLI (Claude Code, Cursor, Codex, Antigravity, etc.):**
+```bash
+npx skills add wespreadjam/jam-skills
+```
+
+**Via Claude Code plugin:**
 ```bash
 /plugin add https://github.com/wespreadjam/jam-skills
 ```
