@@ -9,8 +9,6 @@ description: >-
 
 # GEO Optimize - Expert Analysis
 
-Optimize content to get cited by AI search engines (ChatGPT, Perplexity, Claude, Google AI Overview). This skill performs deep competitive analysis and generates specific, actionable recommendations with ready-to-use content.
-
 ## Usage
 
 ```
